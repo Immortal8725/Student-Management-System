@@ -9,11 +9,11 @@ class Student extends Model
 {
     use HasFactory;
 
-    protected $fillable = [
-        'admission_number', 'first_name', 'last_name', 'date_of_birth',
-        'gender', 'is_active', 'academic_year_id', 'section_id',
-        // add other fields
-    ];
+   protected $fillable = [
+    'admission_number', 'first_name', 'last_name', 'date_of_birth',
+    'gender', 'photo', 'address', 'phone', 'is_active',
+    'academic_year_id', 'section_id',
+];
 
     public function academicYear()
     {

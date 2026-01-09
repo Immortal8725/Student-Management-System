@@ -47,5 +47,8 @@ class DatabaseSeeder extends Seeder
         Teacher::factory(50)
             ->recycle($academicYears)
             ->create();
+
+        Attendance::factory(500)
+            ->create();  // 500 random attendance records
     }
 }
